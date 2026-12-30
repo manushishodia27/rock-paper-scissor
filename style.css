@@ -1,0 +1,14 @@
+body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+  font-family: Segoe UI, Arial, sans-serif; background: #1f2147; color: #1d2240; }
+main { width: min(92vw, 460px); padding: 24px; background: #fff; border-radius: 16px; text-align: center; }
+.scoreboard { display: flex; justify-content: space-around; background: #eef1fb; border-radius: 10px; padding: 12px; }
+.scoreboard strong { display: block; font-size: 28px; }
+.choices { display: flex; gap: 12px; justify-content: center; }
+button { font: inherit; cursor: pointer; border: 2px solid #c5cae0; border-radius: 12px; background: #fff; padding: 10px 16px; }
+.choices button { flex: 1; font-size: 40px; transition: transform .15s; }
+.choices button:hover { transform: scale(1.06); border-color: #3b4cca; }
+.choices span { display: block; font-size: 15px; }
+#result { min-height: 32px; }
+.win { color: #1c8a3b; }
+.lose { color: #c0392b; }
+.draw { color: #9a6b00; }
